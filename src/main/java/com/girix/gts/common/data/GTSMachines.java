@@ -1,6 +1,5 @@
 package com.girix.gts.common.data;
 
-
 import com.gregtechceu.gtceu.api.GTCEuAPI;
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.data.RotationState;
@@ -8,13 +7,12 @@ import com.gregtechceu.gtceu.api.machine.MachineDefinition;
 import com.gregtechceu.gtceu.api.machine.multiblock.PartAbility;
 import com.gregtechceu.gtceu.common.data.machines.GTMachineUtils;
 import com.gregtechceu.gtceu.common.machine.electric.HullMachine;
-import net.minecraft.network.chat.Component;
 
+import net.minecraft.network.chat.Component;
 
 import static com.girix.gts.GregTechSimplified.GTS_REGISTRATE;
 import static com.gregtechceu.gtceu.api.GTValues.*;
 import static com.gregtechceu.gtceu.api.GTValues.UHV;
-
 
 public class GTSMachines {
 

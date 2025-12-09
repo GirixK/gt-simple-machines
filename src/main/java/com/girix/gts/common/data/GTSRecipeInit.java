@@ -1,7 +1,8 @@
 package com.girix.gts.common.data;
 
-import com.girix.gts.data.recipe.MachineStonecutterRecipes;
 import net.minecraft.data.recipes.FinishedRecipe;
+
+import com.girix.gts.data.recipe.MachineStonecutterRecipes;
 
 import java.util.function.Consumer;
 
