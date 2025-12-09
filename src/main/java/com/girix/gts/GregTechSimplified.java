@@ -1,5 +1,7 @@
 package com.girix.gts;
 
+import com.girix.gts.common.data.GTSCreativeModeTabs;
+import com.girix.gts.common.data.GTSMachines;
 import com.gregtechceu.gtceu.api.GTCEuAPI;
 import com.gregtechceu.gtceu.api.data.chemical.material.event.MaterialEvent;
 import com.gregtechceu.gtceu.api.data.chemical.material.event.MaterialRegistryEvent;
@@ -32,6 +34,8 @@ public class GregTechSimplified {
 
     public GregTechSimplified() {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
+
+        GTSCreativeModeTabs.init();
 
         modEventBus.addListener(this::commonSetup);
         modEventBus.addListener(this::clientSetup);
@@ -120,7 +124,7 @@ public class GregTechSimplified {
      * @param event
      */
     private void registerMachines(GTCEuAPI.RegisterEvent<ResourceLocation, MachineDefinition> event) {
-        // CustomMachines.init();
+        GTSMachines.init();
     }
 
     /**

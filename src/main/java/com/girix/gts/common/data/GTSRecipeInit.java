@@ -8,6 +8,6 @@ import java.util.function.Consumer;
 public class GTSRecipeInit {
 
     public static void init(Consumer<FinishedRecipe> provider) {
-        //MachineStonecutterRecipes.init(provider);
+        MachineStonecutterRecipes.init(provider);
     }
 }

@@ -1,5 +1,6 @@
 package com.girix.gts;
 
+import com.girix.gts.common.data.GTSRecipeInit;
 import com.gregtechceu.gtceu.api.addon.GTAddon;
 import com.gregtechceu.gtceu.api.addon.IGTAddon;
 import com.gregtechceu.gtceu.api.registry.registrate.GTRegistrate;
@@ -32,7 +33,7 @@ public class GregTechSimplifiedGTAddon implements IGTAddon {
 
     @Override
     public void addRecipes(Consumer<FinishedRecipe> provider) {
-        // CustomRecipes.init(provider);
+        GTSRecipeInit.init(provider);
     }
 
     @Override
